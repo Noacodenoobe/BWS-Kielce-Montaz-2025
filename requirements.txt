@@ -1,0 +1,28 @@
+# BWS Kielce Montaż 2025 - Zależności Python
+# ===========================================
+
+# Podstawowe biblioteki
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Obsługa CSV i JSON
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# Generowanie raportów
+jinja2>=3.1.0
+markdown>=3.5.0
+
+# Wizualizacja (opcjonalnie)
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Automatyzacja
+schedule>=1.2.0
+
+# Notion API (opcjonalnie)
+notion-client>=2.0.0
+
+# Testy (opcjonalnie)
+pytest>=7.4.0
+pytest-cov>=4.1.0
